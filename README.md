@@ -4,7 +4,7 @@
 Cryptography VTaaS is a zero-knowledge verification demo that shows how cryptographic proofs can support trustworthy clinical data analysis. The project is built around the idea of verifying a medical-trial outcome without revealing every underlying record. Instead of asking users to trust a reported result, the system generates a proof that confirms the computation was performed correctly. This makes the project a useful example of how privacy-preserving verification can be applied to healthcare, research, and other sensitive-data environments where integrity matters as much as confidentiality.
 
 ## Project Goal
-The main goal of this project is to demonstrate Verifiable Trust as a Service through a simple but meaningful use case. Patient data is submitted to the backend, a recovery-rate calculation is executed inside the RISC Zero zkVM, and the final result is returned along with proof-related artifacts. In this flow, the verifier can trust the reported success rate without needing direct access to the raw dataset. That makes the system relevant for domains where auditability, privacy, and tamper-resistance are critical.
+The main goal of out project is to demonstrate Verifiable Trust as a Service through a simple but meaningful use case. Patient data is submitted to the backend, a recovery-rate calculation is executed inside the RISC Zero zkVM, and the final result is returned along with proof-related artifacts. In this flow, the verifier can trust the reported success rate without needing direct access to the raw dataset. That makes the system relevant for domains where auditability, privacy, and tamper-resistance are critical.
 
 ## Tech Stack
 - Rust workspace architecture

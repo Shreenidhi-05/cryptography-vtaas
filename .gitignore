@@ -1,0 +1,12 @@
+# Build output: never commit
+/target/
+**/target/
+
+# Local secrets
+.env
+
+# OS / editor noise
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+*.swp
